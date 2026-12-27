@@ -4,7 +4,7 @@ tier = 2
 stability = "scaffold"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "SigmaOS ark component"
+description = "Archive extractor — tar/zip listing and extraction"
 upstream = []
 
 [contract]
