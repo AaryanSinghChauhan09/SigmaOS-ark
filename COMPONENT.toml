@@ -14,6 +14,6 @@ depends_on = []
 [integrations]
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Beta"
+test_evidence = "cargo test: 12 tests green; GNU tar/python-tarfile/unzip interop verified"
+next_milestone = "zip64/bzip2/zstd formats; GUI frontend; xattr/ACL preservation"
