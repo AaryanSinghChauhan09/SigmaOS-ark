@@ -1,5 +1,5 @@
 [component]
-name = "ark"
+name = "SigmaOS-ark"
 tier = 2
 stability = "scaffold"
 language = "rust"
@@ -8,8 +8,10 @@ description = "SigmaOS ark component"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["ark-engine", "ark-cli"]
 depends_on = []
+
+[integrations]
 
 [maturity]
 status = "Scaffold"
