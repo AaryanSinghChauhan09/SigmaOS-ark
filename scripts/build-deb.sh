@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Archive extractor — tar/zip listing and extraction
- Archive extractor — tar/zip listing and extraction
+ SigmaOS component: Archive extractor — tar/zip listing and extraction
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
