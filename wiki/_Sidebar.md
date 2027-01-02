@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [ark_Wiki](ark_Wiki.md) — SigmaOS-ark Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-ark — Development Plan
 
 ## Fleet
 
