@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! sigmaos-ark — archive manager CLI.
 //!
 //! Commands:
